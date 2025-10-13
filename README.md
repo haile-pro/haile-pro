@@ -8,7 +8,7 @@ Full Stack Developer | MERN Stack Expert | Building the Future of the Web
 Full Stack Developer with a strong track record of success in building and maintaining web applications. Expertise in MERN stack development and React. Proven ability to work independently and as part of a team to deliver high-quality results.
 
 * 🌍  I'm based in ETHIOPIA
-* 🖥️  See my portfolio at [haileab](http://haileab.netlify.app/)
+* 🖥️  See my portfolio at [haileab](https://haileabdev.vercel.app/)
 * 🚀  I'm currently working on [freelancer](https://www.upwork.com/freelancers/~0195108ee8bd07e2f2?mp_source=share)
 
 <a href="https://www.x.com/haileab_dev" target="_blank" rel="noreferrer"><img
