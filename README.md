@@ -9,7 +9,7 @@ Full Stack Developer with a strong track record of success in building and maint
 
 * 🌍  I'm based in ETHIOPIA
 * 🖥️  See my portfolio at [haileab](http://haileab.netlify.app/)
-* 🚀  I'm currently working on [freelancer](http://haileab.netlify.app/)
+* 🚀  I'm currently working on [freelancer](https://www.upwork.com/freelancers/~0195108ee8bd07e2f2?mp_source=share)
 
 <a href="https://www.x.com/haileab_dev" target="_blank" rel="noreferrer"><img
 src="https://img.shields.io/twitter/follow/haileab_dev?logo=twitter&style=for-the-badge&color=10b981&labelColor=000000"
