@@ -1,38 +1,100 @@
+<!-- Beautiful Animated Header -->
+<h1 align="center">
+  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30">
+  Hi, I'm <span style="color:#10b981;">Haileab Shimels</span> 👋
+</h1>
 
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Haileab
-===============================================================================================================================
+<h3 align="center">🚀 Full-Stack Developer | MERN Stack Expert | AWS Certified Cloud Practitioner</h3>
 
-Full Stack Developer | MERN Stack Expert | Building the Future of the Web
--------------------------------------------------------------------------
-
-Full Stack Developer with a strong track record of success in building and maintaining web applications. Expertise in MERN stack development and React. Proven ability to work independently and as part of a team to deliver high-quality results.
-
-* 🌍  I'm based in ETHIOPIA
-* 🖥️  See my portfolio at [haileab](https://haileabdev.vercel.app/)
-* 🚀  I'm currently working on [freelancer](https://www.upwork.com/freelancers/~0195108ee8bd07e2f2?mp_source=share)
-
-<a href="https://www.x.com/haileab_dev" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/twitter/follow/haileab_dev?logo=twitter&style=for-the-badge&color=10b981&labelColor=000000"
-/></a>
-
-### Skills
-
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://jquery.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" width="36" height="36" alt="JQuery" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" width="36" height="36" alt="Vite" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" width="36" height="36" alt="Express" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored-dark.svg" width="36" height="36" alt="Amazon Web Services" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored-dark.svg" width="36" height="36" alt="Photoshop" /></a>
+<p align="center">
+  <a href="https://haileabdev.vercel.app/">🌐 Portfolio</a> • 
+  <a href="https://github.com/haile-pro">💻 GitHub</a> • 
+  <a href="https://www.linkedin.com/in/haileab-shimels-81a559285/">🔗 LinkedIn</a> • 
+  <a href="https://www.upwork.com/freelancers/~0195108ee8bd07e2f2?mp_source=share">🧑‍💼 Upwork</a>
 </p>
 
+---
 
-### Socials
+### 💫 About Me
 
-<p align="left"> <a href="https://www.github.com/haile-pro" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/haileab-shimels-81a559285/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/haileab_dev" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a></p>
+I'm a **Full-Stack Developer** from **Ethiopia** with over **3 years of professional experience**.  
+I specialize in crafting **scalable web apps**, **modern UI/UX**, and **cloud-based systems** using **MERN**, **TypeScript**, and **AWS**.  
 
-### Badges
+⚡ **What I love doing:**
+- Building **dynamic, fast, and secure** applications  
+- Turning complex ideas into **beautiful user experiences**  
+- Helping businesses grow with **modern web solutions**  
 
-### Support Me
+🌍 **Currently Working:** Freelance Developer on [Upwork](https://www.upwork.com/freelancers/~0195108ee8bd07e2f2?mp_source=share)  
+💼 **Open to:** Remote & contract-based projects  
+📫 **Reach me at:** josapzedman@gmail.com  
 
-<ul style="list-style-type: none; margin: 0;">
+---
 
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.buymeacoffee.com/haileab"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a></li>
+### 🧠 Technical Skills
 
-</ul>
+#### 🖥️ Frontend
+React.js • Next.js • TypeScript • Redux • Tailwind CSS • Bootstrap • HTML5 • CSS3 • Vite • jQuery
+
+#### ⚙️ Backend
+Node.js • Express.js • NestJS • GraphQL • REST API • WebSocket • JWT Authentication
+
+#### ☁️ Cloud & DevOps
+AWS (EC2, S3, CloudWatch) • Docker • Firebase • Render • Vercel
+
+#### 🗄️ Databases
+MongoDB • PostgreSQL • MySQL • Redis
+
+#### 🧰 Tools & Testing
+Git • Postman • Jest • Figma • Photoshop
+
+---
+
+### 🏆 Certifications
+- MERN Stack Professional (Evangadi Tech)  
+- AWS Cloud Practitioner  
+- TypeScript Developer (Simplilearn)
+
+---
+
+### 🚀 Featured Projects
+
+**🔹 CentroTechNJ Platform**  
+📊 Service portal for 5,000+ users — reduced ticket time by 30%  
+💳 Stripe integration handling $15k+ transactions/month  
+📅 Google Calendar API for auto-scheduling
+
+**🔹 Lemocar Automotive**  
+🚘 Built advanced vehicle filters (boosted leads by 25%)  
+⚙️ Finance calculator with 95% accuracy  
+
+**🔹 Dilla University System**  
+🎓 Automated HR workflows (cut delays by 85%)  
+☁️ AWS-hosted clearance system — 99.9% uptime  
+
+---
+
+### 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/haile-pro"><img src="https://skillicons.dev/icons?i=github" width="48" /></a>
+  <a href="https://www.linkedin.com/in/haileab-shimels-81a559285/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" /></a>
+  <a href="https://x.com/haileab_dev"><img src="https://skillicons.dev/icons?i=twitter" width="48" /></a>
+  <a href="mailto:josapzedman@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" /></a>
+</p>
+
+---
+
+### ☕ Support My Work
+<p align="center">
+  <a href="https://www.buymeacoffee.com/haileab"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="180"></a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=haile-pro&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haile-pro&layout=compact&theme=tokyonight" height="165"/>
+</p>
+
+<p align="center">💚 _Building the Future of the Web, One Line of Code at a Time_ 💚</p>
