@@ -1,119 +1,33 @@
-<!-- 🌟 Beautiful & Professional GitHub Profile by Haileab Shimels -->
+# Haileab Shimels
 
-<!-- Animated Header -->
-<h1 align="center">
-  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="35"/>
-  <span style="background: linear-gradient(90deg, #00C6FF, #0072FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
-    Hi, I'm Haileab Shimels 👨‍💻
-  </span>
-</h1>
+**Full-stack software engineer based in Ethiopia** · Digital health, mobile apps and learning tools
 
-<h3 align="center">
-  🚀 Full-Stack Developer | MERN Stack Expert | AWS Certified | Building the Future of the Web
-</h3>
+I build web and mobile applications for teams in Ethiopia, the United States and Canada. I’m especially interested in what happens when a phone loses its connection, a device clock is wrong or a user needs information in another language.
 
-<p align="center">
-  <a href="https://haileabdev.vercel.app/">🌐 Portfolio</a> • 
-  <a href="https://github.com/haile-pro">💻 GitHub</a> • 
-  <a href="https://www.linkedin.com/in/haileab-shimels-81a559285/">🔗 LinkedIn</a> • 
-  <a href="https://www.upwork.com/freelancers/~0195108ee8bd07e2f2?mp_source=share">🧑‍💼 Upwork</a>
-</p>
+## Public projects
 
----
+| Project | What to explore |
+| --- | --- |
+| [Leave Management System](https://github.com/haile-pro/-Leave-Management-System) | Follow a leave request through four role-specific dashboards. The README includes [screenshots](https://github.com/haile-pro/-Leave-Management-System#dashboard-screenshots), API routes and setup instructions. |
+| [Clearance Management System](https://github.com/haile-pro/Clearance-Management) | Explore how a React and TypeScript dashboard handles approvals, file uploads and real-time updates through a Node.js API and Socket.IO. |
+| [Ask Evangadi](https://github.com/haile-pro/Aske_Evangadi) | See the client and API for a JavaScript forum where learners ask questions and share answers. |
 
-### 💫 About Me
+## Engineering decisions
 
-I’m a **Full-Stack Developer** from **Ethiopia** with over **3 years of professional experience**, building **scalable**, **high-performance**, and **visually appealing** web applications.  
-I love transforming ideas into digital solutions using **MERN**, **TypeScript**, and **AWS**.
+**Offline trip updates.** In a Flutter app for medical transport, I saved a pending update on the device and reused its request ID when connectivity returned. The app flags conflicts for review and stops automatic retries after 24 hours.
 
-🎯 **Mission:** Craft user-centric web apps that make an impact.  
-💡 **Goal:** Build innovative digital products that help people and businesses grow.  
-🌱 **Currently learning:** Next.js 15, GraphQL, and AI Integration.  
-📫 **Reach me:** `josapzedman@gmail.com`
+**GPS updates under load.** I limited trip history requests to give live location updates priority. In paired local stress tests, the peak number of requests waiting for a database connection fell from 1,668 to 39.
 
----
+**Bilingual hospital announcements.** I built a Next.js API that uses Gemini text-to-speech to announce ticket numbers and rooms in Amharic and English. I combined simultaneous requests for the same announcement and cached the audio for replay.
 
-### 🧠 Tech Stack
+**Telehealth on Android.** I built APIs with NestJS and PostgreSQL, tested booking and video calls with doctor and patient accounts, and released an Android update on Google Play. I traced login failures to incorrect device clocks and added diagnostic codes that users could share with support.
 
-#### 🎨 Frontend
-React • Next.js • TypeScript • Redux • Tailwind CSS • Bootstrap • HTML5 • CSS3 • Vite • jQuery  
+**Exam preparation.** I built a React and TypeScript app that generates quizzes from course objectives and shows learners their completed courses and average scores.
 
-#### ⚙️ Backend
-Node.js • Express.js • NestJS • GraphQL • REST API • WebSocket • JWT Auth  
+## Tools I use
 
-#### ☁️ Cloud & DevOps
-AWS (EC2, S3, CloudWatch) • Docker • Firebase • Render • Vercel  
+- **Mobile** · Flutter, Dart, Kotlin, Android
+- **Web and APIs** · TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL
+- **Testing and delivery** · GitHub Actions, Docker, Google Cloud Run, unit testing, integration testing and load testing
 
-#### 🗄️ Databases
-MongoDB • PostgreSQL • MySQL • Redis  
-
-#### 🧰 Tools
-Git • Postman • Jest • Photoshop • Figma  
-
----
-
-### 🏆 Certifications
-- 🧩 **MERN Stack Professional** – Evangadi Tech  
-- ☁️ **AWS Cloud Practitioner** – Amazon  
-- ⚡ **TypeScript Developer** – Simplilearn  
-
----
-
-### 🚀 Highlight Projects
-
-#### 🧭 **CentroTechNJ Platform**
-- Multi-language MERN portal for 5,000+ users  
-- Reduced support time by 30% with MySQL optimization  
-- Integrated Stripe for $15K+/month transactions  
-- Google Calendar API for automatic scheduling  
-
-#### 🚗 **Lemocar Automotive Platform**
-- Advanced vehicle filter system (boosted leads by 25%)  
-- 95% accuracy finance calculator  
-- 35% faster search with Redis caching  
-
-#### 🎓 **Dilla University HR System**
-- Automated HR workflows (reduced delays by 85%)  
-- AWS-hosted clearance system with 99.9% uptime  
-
----
-
-### ⚡ GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=haile-pro&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=haile-pro&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haile-pro&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
----
-
-### 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/haile-pro"><img src="https://skillicons.dev/icons?i=github" width="48" /></a>
-  <a href="https://www.linkedin.com/in/haileab-shimels-81a559285/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" /></a>
-  <a href="https://x.com/haileab_dev"><img src="https://skillicons.dev/icons?i=twitter" width="48" /></a>
-  <a href="mailto:josapzedman@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" /></a>
-</p>
-
----
-
-### ☕ Support My Work
-
-<p align="center">
-  <a href="https://www.buymeacoffee.com/haileab">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="180">
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00C6FF&center=true&vCenter=true&width=500&lines=💻+Full+Stack+Developer;⚡+MERN+%7C+TypeScript+%7C+AWS;🚀+Turning+Ideas+into+Code;🌍+Let's+Build+Something+Amazing!" alt="Typing SVG" />
-</p>
-
-<p align="center">💚 <b>“Building the Future of the Web, One Line of Code at a Time.”</b> 💚</p>
+[LinkedIn](https://www.linkedin.com/in/haileab-shimels/) · [Portfolio](https://haileabdev.vercel.app/) · [Upwork](https://www.upwork.com/freelancers/~0195108ee8bd07e2f2)
