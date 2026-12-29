@@ -1,16 +1,18 @@
 # Haileab Shimels
 
-**Full-stack software engineer based in Ethiopia** · Digital health, mobile apps and learning tools
+**Full-stack software engineer based in Ethiopia** · Web APIs, mobile apps and digital health
 
-I build web and mobile applications for teams in Ethiopia, the United States and Canada. I’m especially interested in what happens when a phone loses its connection, a device clock is wrong or a user needs information in another language.
+I build web and mobile applications for teams in Ethiopia, the United States and Canada. My work includes medical transport, telehealth and digital learning.
 
-## Public projects
+## Featured project · FuelRoute
 
-| Project | What to explore |
-| --- | --- |
-| [Leave Management System](https://github.com/haile-pro/-Leave-Management-System) | Follow a leave request through four role-specific dashboards. The README includes [screenshots](https://github.com/haile-pro/-Leave-Management-System#dashboard-screenshots), API routes and setup instructions. |
-| [Clearance Management System](https://github.com/haile-pro/Clearance-Management) | Explore how a React and TypeScript dashboard handles approvals, file uploads and real-time updates through a Node.js API and Socket.IO. |
-| [Ask Evangadi](https://github.com/haile-pro/Aske_Evangadi) | See the client and API for a JavaScript forum where learners ask questions and share answers. |
+[**Try the live demo**](https://fuelroute-two.vercel.app/) · [Source code](https://github.com/haile-pro/fuelroute) · [API guide](https://github.com/haile-pro/fuelroute/blob/main/docs/API.md) · [Automated checks](https://github.com/haile-pro/fuelroute/actions/workflows/checks.yml)
+
+[![FuelRoute compares two stops with one on a simulated Chicago to Dallas drive. The extra stop saves $40.82 at the example prices.](assets/fuelroute.png)](https://fuelroute-two.vercel.app/)
+
+I built FuelRoute to show how fuel prices change where a driver should stop. Change the tank range, fuel efficiency or starting fuel, then compare the two plans on the map. Each stop has an itemized receipt.
+
+The [Python planner](https://github.com/haile-pro/fuelroute/blob/main/planner/fuel.py) scans ordered offers in **O(n)** time using a monotonic stack. I checked it against an independent solver on 200 small cases and compared both strategies with the offline JavaScript version across [375 configurations](https://github.com/haile-pro/fuelroute/blob/main/scripts/parity.py).
 
 ## Engineering decisions
 
@@ -27,7 +29,9 @@ I build web and mobile applications for teams in Ethiopia, the United States and
 ## Tools I use
 
 - **Mobile** · Flutter, Dart, Kotlin, Android
-- **Web and APIs** · TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL
+- **Web and APIs** · Python, Django REST Framework, TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL
 - **Testing and delivery** · GitHub Actions, Docker, Google Cloud Run, unit testing, integration testing and load testing
+
+**Earlier projects** · [Leave management](https://github.com/haile-pro/-Leave-Management-System) · [Clearance workflows](https://github.com/haile-pro/Clearance-Management) · [Ask Evangadi](https://github.com/haile-pro/Aske_Evangadi)
 
 [LinkedIn](https://www.linkedin.com/in/haileab-shimels/) · [Portfolio](https://haileabdev.vercel.app/) · [Upwork](https://www.upwork.com/freelancers/~0195108ee8bd07e2f2)
